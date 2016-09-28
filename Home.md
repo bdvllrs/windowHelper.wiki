@@ -1,1 +1,0 @@
-WindowHelper est un helper pour pygame.
